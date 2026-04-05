@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Check Number (Try–Catch Example)</h2>
+
+<input type="number" id="num" placeholder="Enter a number">
+<button onclick="checkNumber()">Check</button>
+
+<p id="result"></p>
+
+<script>
+function checkNumber() {
+    let num = document.getElementById("num").value;
+
+    try {
+        if (num === "") {
+            throw "Please enter a number";
+        }
+
+        num = Number(num);
+
+        if (num < 0) {
+            throw "Number cannot be negative";
+        }
+
+        document.getElementById("result").innerHTML = "Valid Number";
+    }
+    catch (error) {
+        document.getElementById("result").innerHTML = "Error: " + error;
+    }
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!-- <!DOCTYPE html>
+<html>
+    <body>
+        <script>
+            try
+            {
+                let x = 10 / 0;
+                document.write("Result: " + x);
+            }
+            catch(error)
+            {
+                document.write("Error found");
+            }
+            finally
+            {
+                document.write("<br>Program Execution Completed");
+            }
+        </script>
+    </body>
+</html> -->
+
+
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Division using Try–Catch</h2>
+
+<input type="number" id="num1" placeholder="Enter numerator">
+<input type="number" id="num2" placeholder="Enter denominator">
+<button onclick="divide()">Divide</button>
+
+<p id="output"></p>
+
+<script>
+function divide() {
+    try {
+        let a = document.getElementById("num1").value;
+        let b = document.getElementById("num2").value;
+
+        if (a === "" || b === "") {
+            throw "Please enter both numbers";
+        }
+
+        a = Number(a);
+        b = Number(b);
+
+        if (b === 0) {
+            throw "Division by zero is not allowed";
+        }
+
+        let x = a / b;
+        document.getElementById("output").innerHTML = "Result: " + x;
+    }
+    catch (error) {
+        document.getElementById("output").innerHTML = "Error: " + error;
+    }
+    finally {
+        console.log("Program Execution Completed");
+    }
+}
+</script>
+
+</body>
+</html>

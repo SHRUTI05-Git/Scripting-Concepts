@@ -1,0 +1,29 @@
+<html>
+    <head>
+        <title>Electricity Bill</title>
+    </head>
+
+    <body>
+        <script>
+            let units = prompt("Enter electricity units :");
+            units = Number(units);
+            let bill = 0;
+
+            if (units <= 50) {
+                bill = units * 2;
+            }
+            else if (units <=100) {
+                bill = (50 * 2) + ((units - 50)* 3)
+            }
+            else if (units <= 200) {
+                bill = (50 * 2) + (50 * 3) + ((units - 100) * 5 )
+            }
+
+            else {
+                bill = (50 * 2) + (50 * 3) + (100 * 3)+ ((units - 200) * 7 )
+            }
+
+             alert("Total Electricity Bill = ₹" + bill);
+        </script>
+    </body>
+</html>
